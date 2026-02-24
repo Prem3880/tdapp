@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tdapp/static/css/main.c6f674d9.css",
+    "main.js": "/tdapp/static/js/main.04349119.js",
+    "static/js/453.40ad9881.chunk.js": "/tdapp/static/js/453.40ad9881.chunk.js",
+    "index.html": "/tdapp/index.html",
+    "main.c6f674d9.css.map": "/tdapp/static/css/main.c6f674d9.css.map",
+    "main.04349119.js.map": "/tdapp/static/js/main.04349119.js.map",
+    "453.40ad9881.chunk.js.map": "/tdapp/static/js/453.40ad9881.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c6f674d9.css",
+    "static/js/main.04349119.js"
+  ]
+}
